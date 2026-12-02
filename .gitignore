@@ -1,0 +1,8 @@
+# 本地临时
+*.tmp
+Thumbs.db
+desktop.ini
+
+# 商业材料：不进公开仓库（需要时手动加 -f）
+投资Demo方案.md
+投资Demo一页纸.md
