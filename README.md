@@ -1,6 +1,6 @@
 # UE 客户端求职材料
 
-> 主项目（C++ / UnLua / GAS / 联机）：**[zbioii/AshlandFarm](https://github.com/zbioii/AshlandFarm)**
+> 技术仓库：**[github.com/zbioii](https://github.com/zbioii)**（主项目为公司项目，受保密限制未公开）
 > 本仓库只放求职相关材料：作品集、Demo 脚本、面试题库、学习笔记。
 
 ## 如果你只有 5 分钟
